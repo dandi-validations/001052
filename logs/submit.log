@@ -1,0 +1,231 @@
+INFO:    Downloading oras image
+[INFO] Copying local file /home/runner/.cache/dandi-validations/images/dandi-validation_d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1.sif to /home/runner/work/001052/001052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/code/envs/dandi-validation/image 
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 2)
+  save (ok: 1)
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+containers_add(ok): /home/runner/work/001052/001052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/code/envs/dandi-validation/image (file)
+action summary:
+  add (ok: 2)
+  containers_add (ok: 1)
+  save (ok: 1)
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+INFO:    Cleaning up image...
+2026-12-23T14:11:14+0000 [INFO    ] con-duct: python-dotenv not installed, skipping .env file loading
+2026-12-23T14:11:14+0000 [INFO    ] con-duct: duct 0.23.0 is executing "datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4: dandi validate (streaming) of Dandiset 001052 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/001052 --output ./derivatives bash './code/run.sh' '.' '001052' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/001052/draft/dandiset.yaml?versionId=Pcnfp6q9_Ccx3z5gqF2BZwch.EW_vTBI'"...
+2026-12-23T14:11:14+0000 [INFO    ] con-duct: Log files will be written to ./logs/duct_
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.3.0",
+    "bids-validator-deno": "3.1.1"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 001052 from its S3 manifest ===
+fromkey(ok): /home/runner/work/001052/001052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001052/sub-Rat425/sub-Rat425_ses-Rat425-MFB.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001052/001052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001052/sub-Rat424/sub-Rat424_ses-Rat424-MFB.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001052/001052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001052/sub-Rat406/sub-Rat406_ses-Rat406-PFC.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001052/001052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001052/sub-Rat439/sub-Rat439_ses-Rat439-MFB.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001052/001052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001052/sub-Rat438/sub-Rat438_ses-Rat438-MFB.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001052/001052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001052/sub-Rat463/sub-Rat463_ses-Rat463-PFC.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001052/001052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001052/sub-Rat445/sub-Rat445_ses-Rat445-MFB.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001052/001052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001052/sub-Rat458/sub-Rat458_ses-Rat458-PFC.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001052/001052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001052/sub-Rat495/sub-Rat495_ses-Rat495-PFC.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001052/001052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001052/sub-Rat482/sub-Rat482_ses-Rat482-PFC.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001052/001052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001052/sub-Rat506/sub-Rat506_ses-Rat506-MFB.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001052/001052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001052/sub-Rat504/sub-Rat504_ses-Rat504-MFB.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001052/001052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001052/sub-Rat467/sub-Rat467_ses-Rat467-PFC.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001052/001052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001052/sub-Rat511/sub-Rat511_ses-Rat511-MFB.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001052/001052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001052/sub-Rat513/sub-Rat513_ses-Rat513-MFB.nwb (file) [registered URL]
+action summary:
+  fromkey (ok: 15)
+Registered 15 of 15 files with their S3 URLs (none downloaded).
+=== Validating Dandiset 001052 (--missing-file-content=stream, -J 8) ===
+2026-12-23 14:11:23,199 [    INFO] Validating 15 files
+2026-12-23 14:11:35,642 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:11:35,698 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:11:35,809 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:11:36,175 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-23 14:11:36,386 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-23 14:11:36,397 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-23 14:11:36,697 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:11:36,717 [    INFO] [1/15] sub-Rat425/sub-Rat425_ses-Rat425-MFB.nwb: 2 issues
+2026-12-23 14:11:36,718 [    INFO] [2/15] sub-Rat506/sub-Rat506_ses-Rat506-MFB.nwb: 2 issues
+2026-12-23 14:11:36,718 [    INFO] [3/15] sub-Rat504/sub-Rat504_ses-Rat504-MFB.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-23 14:11:36,787 [    INFO] [4/15] sub-Rat406/sub-Rat406_ses-Rat406-PFC.nwb: 2 issues
+2026-12-23 14:11:36,804 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-23 14:11:37,167 [    INFO] [5/15] sub-Rat467/sub-Rat467_ses-Rat467-PFC.nwb: 2 issues
+2026-12-23 14:11:37,170 [    INFO] [6/15] sub-Rat458/sub-Rat458_ses-Rat458-PFC.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-23 14:11:37,474 [    INFO] [7/15] sub-Rat513/sub-Rat513_ses-Rat513-MFB.nwb: 2 issues
+2026-12-23 14:11:37,610 [    INFO] [8/15] sub-Rat424/sub-Rat424_ses-Rat424-MFB.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-23 14:11:39,186 [    INFO] [9/15] sub-Rat438/sub-Rat438_ses-Rat438-MFB.nwb: 2 issues
+2026-12-23 14:11:39,283 [    INFO] [10/15] sub-Rat439/sub-Rat439_ses-Rat439-MFB.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-23 14:11:39,424 [    INFO] [11/15] sub-Rat482/sub-Rat482_ses-Rat482-PFC.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-23 14:11:39,574 [    INFO] [12/15] sub-Rat463/sub-Rat463_ses-Rat463-PFC.nwb: 2 issues
+2026-12-23 14:11:39,672 [    INFO] [13/15] sub-Rat511/sub-Rat511_ses-Rat511-MFB.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-23 14:11:39,791 [    INFO] [14/15] sub-Rat495/sub-Rat495_ses-Rat495-PFC.nwb: 2 issues
+2026-12-23 14:11:39,877 [    INFO] [15/15] sub-Rat445/sub-Rat445_ses-Rat445-MFB.nwb: 2 issues
+2026-12-23 14:11:40,993 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 45
+By severity:
+  ERROR: 15
+  WARNING: 15
+  INFO: 15
+By validator:
+  nwbinspector: 30
+  dandi: 15
+By standard:
+  N/A: 30
+  DANDI-LAYOUT: 15
+2026-12-23 14:11:40,993 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.23-14.11.20Z-4007.log
+dandi validate exited with 1
+=== Summarizing results ===
+2026-12-23 14:11:41,802 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.23-14.11.41Z-9115.log
+=== Writing results ===
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
+run(ok): /home/runner/work/001052/001052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation.jsonl.gz (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/001052/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 4)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)
+2026-12-23T14:11:44+0000 [INFO    ] con-duct: Summary:
+Exit Code: 0
+Command: datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4: dandi validate (streaming) of Dandiset 001052 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/001052 --output ./derivatives bash './code/run.sh' '.' '001052' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/001052/draft/dandiset.yaml?versionId=Pcnfp6q9_Ccx3z5gqF2BZwch.EW_vTBI'
+Log files location: ./logs/duct_
+Wall Clock Time: 29.045 sec
+Memory Peak Usage (RSS): 2.0 GB
+Memory Average Usage (RSS): 1.0 GB
+Virtual Memory Peak Usage (VSZ): 1.1 TB
+Virtual Memory Average Usage (VSZ): 195.2 GB
+Memory Peak Percentage: 11.00%
+Memory Average Percentage: 5.58%
+CPU Peak Usage: 472.90%
+Average CPU Usage: 295.69%
+
